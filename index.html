@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello World App</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 600px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    .row {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    input {
+      flex: 1;
+      padding: 0.6rem 0.8rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      padding: 0.6rem 1.2rem;
+      background-color: #2563eb;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    #output {
+      margin-top: 1.25rem;
+      padding: 0.75rem 1rem;
+      background: #eff6ff;
+      border-radius: 8px;
+      color: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="greeting">Hello, World!</h1>
+    <p>Welcome to your simple Hello World app.</p>
+    <div class="row">
+      <input type="text" id="nameInput" placeholder="Enter your name or a message..." />
+      <button id="greetBtn">Update</button>
+    </div>
+    <div id="output">Ready!</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
